@@ -1,0 +1,489 @@
+/* ========================================================
+   ESTILOS PRINCIPALES - MEGHAFRIO (GELATO POP MINIMALIST)
+   ======================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap');
+
+:root {
+    --color-fresa: #ff6b8b;
+    --color-vainilla: #ffd166;
+    --color-menta: #4ecdc4;
+    --color-fondo: #fffdf9;
+    --color-texto: #2b2d42;
+    --color-blanco: #ffffff;
+    --sombra-dulce: 0 10px 25px rgba(255, 107, 139, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Quicksand', sans-serif;
+}
+
+body {
+    /* Degradado vibrante estilo "Helado Tutti-Frutti" (Fresa a Mango) */
+    background: linear-gradient(135deg, #ff9a9e 0%, #ffdf9e 100%);
+    background-attachment: fixed; /* Mantiene el fondo estático y perfecto al hacer scroll */
+    color: var(--color-texto);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* --- BARRA DE NAVEGACIÓN DIVERTIDA --- */
+.navbar-dulce {
+    background-color: var(--color-blanco);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-meghafrio {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--color-fresa);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-meghafrio span {
+    color: var(--color-menta);
+}
+
+.menu-enlaces-helado {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.menu-enlaces-helado a {
+    text-decoration: none;
+    color: var(--color-texto);
+    font-weight: 600;
+    font-size: 14px;
+    padding: 8px 16px;
+    border-radius: 20px; /* Bordes de pastilla */
+    transition: all 0.3s ease;
+}
+
+.menu-enlaces-helado a:hover, .menu-enlaces-helado a.activo {
+    background-color: var(--color-fresa);
+    color: var(--color-blanco);
+}
+
+/* --- CONTENEDOR PRINCIPAL --- */
+.main-contenedor {
+    flex: 1;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    width: 100%;
+}
+
+/* --- BANNERS REDONDEADOS --- */
+/* --- BANNERS REDONDEADOS CON IMAGEN DE FONDO --- */
+/* --- BANNERS REDONDEADOS CON EFECTO VIDRIO (GLASSMORPHISM) --- */
+.banner-principal {
+    /* Quitamos el degradado amarillo y dejamos solo la foto para lucirla */
+    background-image: url(helado.png); 
+    background-size: cover;
+    background-position: center;
+    border-radius: 40px;
+    padding: 60px 20px; /* Margen interno para centrar la caja */
+    margin-bottom: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: var(--sombra-dulce);
+}
+
+/* LA MAGIA: Caja de cristal difuminada */
+.caja-cristal {
+    background: rgba(255, 255, 255, 0.76); /* Fondo blanco casi transparente */
+    backdrop-filter: blur(8px); /* Desenfoca el fondo creando el efecto vidrio */
+    -webkit-backdrop-filter: blur(8px); /* Soporte para Safari */
+    padding: 40px 50px;
+    border-radius: 30px;
+    max-width: 800px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); /* Sombra suave */
+    border: 2px solid rgba(255, 255, 255, 0.6); /* Borde blanco brillante simulando el borde del cristal */
+}
+
+/* Estilos de texto limpios (Forzando quitar el fondo fucsia) */
+.caja-cristal h1 {
+    font-size: 42px;
+    color: var(--color-fresa); /* Título en el tono rosa original de MeghaFrio */
+    margin-bottom: 15px;
+    background: transparent !important; 
+}
+
+.caja-cristal p {
+    font-size: 18px !important;
+    color: var(--color-texto) !important;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    background: transparent !important; 
+}
+
+.banner-principal h1 {
+    font-size: 42px;
+    color: var(--color-texto);
+    margin-bottom: 15px;
+    text-shadow: 1px 1px 5px rgba(255,255,255,0.8); /* Brillo blanco para resaltar */
+}
+.btn-pedir {
+    display: inline-block;
+    background-color: var(--color-fresa);
+    color: var(--color-blanco);
+    padding: 14px 35px;
+    border-radius: 50px;
+    font-weight: 700;
+    text-decoration: none;
+    margin-top: 20px;
+    font-size: 16px;
+    transition: transform 0.3s;
+}
+
+.btn-pedir:hover {
+    transform: scale(1.08);
+    background-color: var(--color-menta);
+}
+
+/* --- CATÁLOGO DE HELADOS --- */
+.titulo-seccion {
+    text-align: center;
+    font-size: 28px;
+    color:yellow;
+    margin-bottom: 30px;
+}
+
+.grilla-helados {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card-helado {
+    background-color: var(--color-blanco);
+    border-radius: 30px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.04);
+    transition: transform 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-helado:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--sombra-dulce);
+}
+
+.img-caja {
+    background-color: var(--color-fondo);
+    border-radius: 20px;
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+/* Contenedor de la imagen/icono */
+.img-caja {
+    background-color: var(--color-fondo);
+    border-radius: 20px;
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+    overflow: hidden; /* IMPORTANTE: Oculta todo lo que intente salirse de la caja */
+}
+
+/* NUEVA REGLA: Controla el tamaño de la foto del helado */
+.img-caja img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Hace que la foto rellene todo el cuadro sin deformarse */
+}
+
+.precio-helado {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--color-fresa);
+    margin: 10px 0;
+}
+
+/* --- FOOTER DE ONDAS --- */
+.footer-redondo {
+    background-color: var(--color-texto);
+    color: var(--color-blanco);
+    border-radius: 50px 50px 0 0; /* Solo bordes superiores redondos, muy diferente a los tuyos */
+    padding: 50px 30px 20px;
+    margin-top: 40px;
+}
+
+.footer-info-flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.footer-bloque h3 {
+    color: var(--color-vainilla);
+    margin-bottom: 15px;
+}
+
+.footer-bloque p, .footer-bloque a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 8px;
+    display: block;
+}
+/* ========================================================
+   ESTILOS ADICIONALES PARA LAS OTRAS PÁGINAS (MEGHAFRIO)
+   ======================================================== */
+
+/* Página: Nosotros */
+.nosotros-caja {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    background-color: var(--color-blanco);
+    padding: 40px;
+    border-radius: 40px;
+    align-items: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+}
+
+.nosotros-texto {
+    flex: 1;
+    min-width: 300px;
+}
+
+/* Página: Nosotros (Caja con imagen de fondo en lugar de icono) */
+.nosotros-icono-gigante {
+    flex: 1;
+    min-width: 300px;
+    height: 300px;
+    
+    /* AQUÍ PONES EL NOMBRE DE TU FOTO */
+    background-image: url(h1.png); 
+    
+    background-size: cover;
+    background-position: center;
+    border-radius: 30px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08); /* Sombra suave para darle volumen */
+}
+
+/* Página: Catálogo (Filtros en Burbujas) */
+.filtros-burbuja {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.filtro-btn {
+    background-color: var(--color-blanco);
+    border: 2px solid var(--color-vainilla);
+    padding: 10px 24px;
+    border-radius: 30px;
+    font-weight: 700;
+    color: var(--color-texto);
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.filtro-btn:hover, .filtro-btn.activo {
+    background-color: var(--color-vainilla);
+}
+
+/* Página: Blog (Tarjetas Horizontales) */
+.lista-blog {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.card-blog-horizontal {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: var(--color-blanco);
+    border-radius: 30px;
+    padding: 20px;
+    gap: 25px;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+}
+
+.blog-img-caja {
+    width: 150px;
+    height: 150px;
+    background-color: var(--color-menta);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    color: var(--color-blanco);
+}
+
+/* Página: Contacto */
+.contacto-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+.formulario-helado {
+    background-color: var(--color-blanco);
+    padding: 40px;
+    border-radius: 40px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+}
+
+.input-dulce {
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 20px;
+    border: 2px solid #f1f5f9;
+    border-radius: 20px;
+    background-color: #f8fafc;
+    outline: none;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+.input-dulce:focus {
+    border-color: var(--color-fresa);
+    background-color: var(--color-blanco);
+}
+
+.burbuja-contacto {
+    background-color: var(--color-vainilla);
+    padding: 25px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+/* Mapa interactivo estilo burbuja para MeghaFrio */
+.mapa-burbuja {
+    width: 100%;
+    height: 220px; /* Altura ideal para que quede alineado con el formulario */
+    border-radius: 30px;
+    overflow: hidden; /* Obliga al mapa a no salirse de los bordes curvos */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.04);
+    margin-bottom: 20px;
+    border: 4px solid var(--color-blanco); /* Borde blanco para que resalte sobre el fondo */
+}
+
+.mapa-burbuja iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+/* ========================================================
+   DISEÑO RESPONSIVO (MÓVILES Y TABLETS)
+   ======================================================== */
+@media (max-width: 768px) {
+    /* Adapta la barra de navegación para que los enlaces bajen ordenados */
+    .navbar-dulce {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+    }
+    
+    .menu-enlaces-helado {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .menu-enlaces-helado a {
+        font-size: 13px;
+        padding: 6px 12px;
+    }
+
+    /* Reduce los tamaños gigantes del banner para que entren en la pantalla */
+    .banner-principal {
+        padding: 40px 20px;
+        border-radius: 30px;
+    }
+
+    .banner-principal h1 {
+        font-size: 28px;
+    }
+
+    .banner-principal p {
+        font-size: 14px !important;
+    }
+
+    /* Ajusta las cajas de Nosotros y Contacto para que se apilen verticalmente */
+    .nosotros-caja, .contacto-grid, .card-blog-horizontal {
+        flex-direction: column;
+        padding: 25px;
+        text-align: center;
+    }
+
+    .nosotros-icono-gigante {
+        min-width: 100%;
+        height: 200px;
+    }
+
+    /* Centra el footer en móviles */
+    .footer-info-flex {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+    
+    .footer-redondo {
+        border-radius: 30px 30px 0 0;
+        padding: 30px 20px 20px;
+    }
+}
+
+/* ========================================================
+   BOTÓN FLOTANTE DE WHATSAPP (ESTILO BURBUJA)
+   ======================================================== */
+.btn-whatsapp-helado {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #25d366; /* Verde oficial de WhatsApp */
+    color: #ffffff;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    box-shadow: 0 5px 15px rgba(37, 211, 102, 0.4); /* Sombra verde brillante */
+    z-index: 9999;
+    text-decoration: none;
+    /* Animación de rebote lúdica (diferente a la de la otra tienda) */
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.btn-whatsapp-helado:hover {
+    transform: scale(1.15) rotate(-10deg); /* Se agranda y gira un poquito */
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delivery | MeghaFrio</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar-dulce">
+        <a href="index.html" class="logo-meghafrio"><i class="fa-solid fa-ice-cream"></i> Megha<span>Frio</span></a>
+        <ul class="menu-enlaces-helado">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">La Heladería</a></li>
+            <li><a href="catalogo.html">Sabores</a></li>
+            <li><a href="blog.html">Dulce Blog</a></li>
+            <li><a href="contacto.html" class="activo">Delivery</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-contenedor">
+        <h2 class="titulo-seccion">Pide tu Helado por Delivery</h2>
+        
+        <div class="contacto-grid">
+            <!-- Columna de Información -->
+            <div>
+                <div class="burbuja-contacto">
+                    <i class="fa-brands fa-whatsapp" style="font-size: 30px; color: #25d366;"></i>
+                    <div>
+                        <h4 style="margin-bottom: 5px;">Pedidos por WhatsApp</h4>
+                        <p style="font-weight: bold; color: var(--color-texto);">999-456-123</p>
+                    </div>
+                </div>
+                
+                <div class="burbuja-contacto" style="background-color: #fff0f2;">
+                    <i class="fa-solid fa-motorcycle" style="font-size: 30px; color: var(--color-fresa);"></i>
+                    <div>
+                        <h4 style="margin-bottom: 5px;">Zonas de Reparto</h4>
+                        <p style="font-size: 14px; color: var(--color-texto);">Envíos rápidos a todo Huaycán, Puruchuco y Santa Clara (Ate).</p>
+                    </div>
+                </div>
+                <div class="mapa-burbuja">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31221.716497042577!2d-76.840733!3d-12.0166019!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105e9dbf7c00001%3A0x62955f0120153!2sHuayc%C3%A1n%2C%20Ate!5e0!3m2!1ses-419!2spe!4v1700000000000!5m2!1ses-419!2spe" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+
+            <!-- Columna del Formulario -->
+            <div class="formulario-helado">
+                <input type="text" class="input-dulce" placeholder="Tu nombre completo">
+                <input type="tel" class="input-dulce" placeholder="Número de celular">
+                <select class="input-dulce">
+                    <option value="">¿Qué deseas pedir?</option>
+                    <option value="litro">Helado por 1 Litro</option>
+                    <option value="paletas">Caja de Paletas Mixtas</option>
+                    <option value="conos">Conos individuales</option>
+                </select>
+                <textarea rows="3" class="input-dulce" placeholder="Escribe los sabores que quieres o alguna indicación..."></textarea>
+                
+                <button class="btn-pedir" style="width: 100%; border: none; cursor: pointer;"><i class="fa-brands fa-whatsapp"></i> Enviar Pedido a WhatsApp</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer-redondo">
+        <!-- ... Mismo footer de index.html ... -->
+        <div class="footer-info-flex">
+            <div class="footer-bloque">
+                <h3>MeghaFrio</h3>
+                <p>Heladería Artesanal en Huaycán.</p>
+                <p>Hechos con pura fruta.</p>
+            </div>
+            <div class="footer-bloque">
+                <h3>Enlaces Dulces</h3>
+                <a href="catalogo.html">Ver Sabores</a>
+                <a href="blog.html">Blog Heladero</a>
+            </div>
+            <div class="footer-bloque">
+                <h3>Delivery Directo</h3>
+                <p><i class="fa-solid fa-phone"></i> 999-456-123</p>
+                <p><i class="fa-solid fa-location-dot"></i> Ate, Lima Este</p>
+            </div>
+        </div>
+        <p style="text-align: center; border-top: 1px solid #475569; margin-top: 30px; padding-top: 20px; font-size: 12px; color: #94a3b8;">MeghaFrio © 2026 - Proyecto de Interfaz para IESTP Huaycán.</p>
+    </footer>
+    <a href="https://wa.me/51999999999" class="btn-whatsapp-helado" target="_blank" title="¡Pide tu helado aquí!">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabores | MeghaFrio</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar-dulce">
+        <a href="index.html" class="logo-meghafrio"><i class="fa-solid fa-ice-cream"></i> Megha<span>Frio</span></a>
+        <ul class="menu-enlaces-helado">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">La Heladería</a></li>
+            <li><a href="catalogo.html" class="activo">Sabores</a></li>
+            <li><a href="blog.html">Dulce Blog</a></li>
+            <li><a href="contacto.html">Delivery</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-contenedor">
+        <h2 class="titulo-seccion">Nuestra Vitrina de Helados</h2>
+        
+        <!-- Filtros tipo burbuja (muy distintos a la tienda de maquillaje) -->
+        <div class="filtros-burbuja">
+            <button class="filtro-btn activo">Todos los sabores</button>
+            <button class="filtro-btn">A base de Leche</button>
+            <button class="filtro-btn">De Fruta (Agua)</button>
+            <button class="filtro-btn">Veganos 🌱</button>
+            <button class="filtro-btn">Paletas</button>
+        </div>
+
+        <div class="grilla-helados">
+            <!-- 1 -->
+            <div class="card-helado">
+                <!-- La imagen va dentro de img-caja -->
+                <div class="img-caja">
+                    <img src="h2.png" alt="Cono Fresa Supremo">
+                </div>
+                <h3 style="font-size: 16px;">Cono Fresa Supremo</h3>
+                <p class="precio-helado">S/. 8.50</p>
+                <a href="contacto.html" class="btn-pedir" style="padding: 10px; font-size: 13px; margin-top: auto;">Pedir</a>
+            </div>
+            <!-- 2 -->
+            <div class="card-helado">
+                <div class="img-caja"><img src="h3.png" alt=""></div>
+                <h3 style="font-size: 16px;">Waffle Vainilla y Manjar</h3>
+                <p class="precio-helado">S/. 12.00</p>
+                <a href="contacto.html" class="btn-pedir" style="padding: 10px; font-size: 13px; margin-top: auto;">Pedir</a>
+            </div>
+            <!-- 3 -->
+            <div class="card-helado">
+                <div class="img-caja"><img src="h4.png" alt=""></div>
+                <h3 style="font-size: 16px;">Copa Menta Vegana</h3>
+                <p class="precio-helado">S/. 10.00</p>
+                <a href="contacto.html" class="btn-pedir" style="padding: 10px; font-size: 13px; margin-top: auto;">Pedir</a>
+            </div>
+            <!-- 4 -->
+            <div class="card-helado">
+                <div class="img-caja"><img src="h5.png" alt=""></div>
+                <h3 style="font-size: 16px;">Brownie con Helado</h3>
+                <p class="precio-helado">S/. 15.00</p>
+                <a href="contacto.html" class="btn-pedir" style="padding: 10px; font-size: 13px; margin-top: auto;">Pedir</a>
+            </div>
+            <!-- 5 -->
+            <div class="card-helado">
+                <div class="img-caja"><img src="h6.png" alt=""></div>
+                <h3 style="font-size: 16px;">Paleta de Maracuyá</h3>
+                <p class="precio-helado">S/. 5.00</p>
+                <a href="contacto.html" class="btn-pedir" style="padding: 10px; font-size: 13px; margin-top: auto;">Pedir</a>
+            </div>
+            <!-- 6 -->
+            <div class="card-helado">
+                <div class="img-caja"><img src="h7.png" alt=""></div>
+                <h3 style="font-size: 16px;">Milkshake de Oreo</h3>
+                <p class="precio-helado">S/. 14.00</p>
+                <a href="contacto.html" class="btn-pedir" style="padding: 10px; font-size: 13px; margin-top: auto;">Pedir</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer-redondo">
+        <!-- ... Mismo footer de index.html ... -->
+        <div class="footer-info-flex">
+            <div class="footer-bloque">
+                <h3>MeghaFrio</h3>
+                <p>Heladería Artesanal en Huaycán.</p>
+                <p>Hechos con pura fruta.</p>
+            </div>
+            <div class="footer-bloque">
+                <h3>Enlaces Dulces</h3>
+                <a href="catalogo.html">Ver Sabores</a>
+                <a href="blog.html">Blog Heladero</a>
+            </div>
+            <div class="footer-bloque">
+                <h3>Delivery Directo</h3>
+                <p><i class="fa-solid fa-phone"></i> 999-456-123</p>
+                <p><i class="fa-solid fa-location-dot"></i> Ate, Lima Este</p>
+            </div>
+        </div>
+        <p style="text-align: center; border-top: 1px solid #475569; margin-top: 30px; padding-top: 20px; font-size: 12px; color: #94a3b8;">MeghaFrio © 2026 - Proyecto de Interfaz para IESTP Huaycán.</p>
+    </footer>
+    <a href="https://wa.me/51999999999" class="btn-whatsapp-helado" target="_blank" title="¡Pide tu helado aquí!">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+</body>
+</html>
